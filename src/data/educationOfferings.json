@@ -1,0 +1,146 @@
+[
+    {
+        "id": "9a1b2c3d-0001-4e5f-8a9b-1c2d3e4f5a01",
+        "educationId": "a7f3c1e2-4b8d-4f1a-9c2e-8d1b5e6f7a01",
+        "modeId": "550e8400-e29b-41d4-a716-446655440001",
+        "price": 25000,
+        "currency": "TRY",
+        "capacity": 30,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0002-4e5f-8a9b-1c2d3e4f5a02",
+        "educationId": "a7f3c1e2-4b8d-4f1a-9c2e-8d1b5e6f7a01",
+        "modeId": "550e8400-e29b-41d4-a716-446655440002",
+        "price": 40000,
+        "currency": "TRY",
+        "capacity": 16,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0003-4e5f-8a9b-1c2d3e4f5a03",
+        "educationId": "a7f3c1e2-4b8d-4f1a-9c2e-8d1b5e6f7a01",
+        "modeId": "550e8400-e29b-41d4-a716-446655440003",
+        "price": 32000,
+        "currency": "TRY",
+        "capacity": 20,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0004-4e5f-8a9b-1c2d3e4f5a04",
+        "educationId": "b8e4d2f3-5c9e-4a2b-8d3f-9e2c6f7a8b02",
+        "modeId": "550e8400-e29b-41d4-a716-446655440001",
+        "price": 28000,
+        "currency": "TRY",
+        "capacity": 30,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0005-4e5f-8a9b-1c2d3e4f5a05",
+        "educationId": "b8e4d2f3-5c9e-4a2b-8d3f-9e2c6f7a8b02",
+        "modeId": "550e8400-e29b-41d4-a716-446655440003",
+        "price": 36000,
+        "currency": "TRY",
+        "capacity": 18,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0006-4e5f-8a9b-1c2d3e4f5a06",
+        "educationId": "c9f5e3a4-6d0f-4b3c-9e4a-0f3d7a8b9c03",
+        "modeId": "550e8400-e29b-41d4-a716-446655440001",
+        "price": 18000,
+        "currency": "TRY",
+        "capacity": 40,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0007-4e5f-8a9b-1c2d3e4f5a07",
+        "educationId": "c9f5e3a4-6d0f-4b3c-9e4a-0f3d7a8b9c03",
+        "modeId": "550e8400-e29b-41d4-a716-446655440002",
+        "price": 27000,
+        "currency": "TRY",
+        "capacity": 20,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0008-4e5f-8a9b-1c2d3e4f5a08",
+        "educationId": "d0a6f4b5-7e1a-4c4d-8f5b-1a4e8b9c0d04",
+        "modeId": "550e8400-e29b-41d4-a716-446655440001",
+        "price": 16000,
+        "currency": "TRY",
+        "capacity": 35,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0009-4e5f-8a9b-1c2d3e4f5a09",
+        "educationId": "d0a6f4b5-7e1a-4c4d-8f5b-1a4e8b9c0d04",
+        "modeId": "550e8400-e29b-41d4-a716-446655440003",
+        "price": 24000,
+        "currency": "TRY",
+        "capacity": 20,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0010-4e5f-8a9b-1c2d3e4f5a10",
+        "educationId": "e1b7a5c6-8f2b-4d5e-9a6c-2b5f9c0d1e05",
+        "modeId": "550e8400-e29b-41d4-a716-446655440002",
+        "price": 55000,
+        "currency": "TRY",
+        "capacity": 12,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0011-4e5f-8a9b-1c2d3e4f5a11",
+        "educationId": "e1b7a5c6-8f2b-4d5e-9a6c-2b5f9c0d1e05",
+        "modeId": "550e8400-e29b-41d4-a716-446655440003",
+        "price": 45000,
+        "currency": "TRY",
+        "capacity": 14,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0012-4e5f-8a9b-1c2d3e4f5a12",
+        "educationId": "f2c8b6d7-9a3c-4e6f-8b7d-3c6a0d1e2f06",
+        "modeId": "550e8400-e29b-41d4-a716-446655440002",
+        "price": 70000,
+        "currency": "TRY",
+        "capacity": 10,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0013-4e5f-8a9b-1c2d3e4f5a13",
+        "educationId": "03d9c7e8-0b4d-4f7a-9c8e-4d7b1e2f3a07",
+        "modeId": "550e8400-e29b-41d4-a716-446655440002",
+        "price": 42000,
+        "currency": "TRY",
+        "capacity": 15,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0014-4e5f-8a9b-1c2d3e4f5a14",
+        "educationId": "03d9c7e8-0b4d-4f7a-9c8e-4d7b1e2f3a07",
+        "modeId": "550e8400-e29b-41d4-a716-446655440003",
+        "price": 34000,
+        "currency": "TRY",
+        "capacity": 18,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0015-4e5f-8a9b-1c2d3e4f5a15",
+        "educationId": "14e0d8f9-1c5e-4a8b-8d9f-5e8c2f3a4b08",
+        "modeId": "550e8400-e29b-41d4-a716-446655440001",
+        "price": 26000,
+        "currency": "TRY",
+        "capacity": 25,
+        "isActive": true
+    },
+    {
+        "id": "9a1b2c3d-0016-4e5f-8a9b-1c2d3e4f5a16",
+        "educationId": "14e0d8f9-1c5e-4a8b-8d9f-5e8c2f3a4b08",
+        "modeId": "550e8400-e29b-41d4-a716-446655440003",
+        "price": 35000,
+        "currency": "TRY",
+        "capacity": 16,
+        "isActive": true
+    }
+]

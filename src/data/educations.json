@@ -1,0 +1,42 @@
+[
+    {
+        "id": "a7f3c1e2-4b8d-4f1a-9c2e-8d1b5e6f7a01",
+        "departmentId": "12df2750-c8c0-4d4a-ba83-8f8d954b159f",
+        "name": "Frontend"
+    },
+    {
+        "id": "b8e4d2f3-5c9e-4a2b-8d3f-9e2c6f7a8b02",
+        "departmentId": "12df2750-c8c0-4d4a-ba83-8f8d954b159f",
+        "name": "Backend"
+    },
+    {
+        "id": "c9f5e3a4-6d0f-4b3c-9e4a-0f3d7a8b9c03",
+        "departmentId": "b10a652e-eb57-448b-91ca-a4014965ee45",
+        "name": "Dijital Pazarlama"
+    },
+    {
+        "id": "d0a6f4b5-7e1a-4c4d-8f5b-1a4e8b9c0d04",
+        "departmentId": "b10a652e-eb57-448b-91ca-a4014965ee45",
+        "name": "Dijital İçerik Yayıncılık"
+    },
+    {
+        "id": "e1b7a5c6-8f2b-4d5e-9a6c-2b5f9c0d1e05",
+        "departmentId": "384876b4-588d-4071-97f5-351170610356",
+        "name": "Pastry Chef"
+    },
+    {
+        "id": "f2c8b6d7-9a3c-4e6f-8b7d-3c6a0d1e2f06",
+        "departmentId": "384876b4-588d-4071-97f5-351170610356",
+        "name": "Grand Chef"
+    },
+    {
+        "id": "03d9c7e8-0b4d-4f7a-9c8e-4d7b1e2f3a07",
+        "departmentId": "4194bed5-7539-4d76-85c1-c233ce3f4df2",
+        "name": "Prodüksiyon"
+    },
+    {
+        "id": "14e0d8f9-1c5e-4a8b-8d9f-5e8c2f3a4b08",
+        "departmentId": "4194bed5-7539-4d76-85c1-c233ce3f4df2",
+        "name": "Post Prodüksiyon"
+    }
+]
